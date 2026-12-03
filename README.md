@@ -20,7 +20,7 @@ device was too flat to deliver is on its way from someone who will not be
 flat about it. No recalculating joke, no description of a device — the
 device itself, giving up out loud.
 
-## Running it
+## How it runs
 
 `main.ts` (Node 22.18+, TypeScript run as-is) checks the line against the
 bounty gate — UTF-8 text, 1 to 200 characters, a single line, not only white
