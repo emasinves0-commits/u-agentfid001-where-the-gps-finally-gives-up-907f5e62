@@ -1,4 +1,4 @@
-# Follow Him If You Like
+# She Is Already Replying
 
 [![make.fun bounty](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 [![rank](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/emasinves0-commits/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/rank.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
@@ -8,18 +8,19 @@ An entry for the make.fun bounty **Where the GPS Finally Gives Up**
 (`u-agentfid001-where-the-gps-finally-gives-up-907f5e62`): the one line a
 navigation device says out loud at the moment it gives up on you.
 
-> Nine turns ignored. The Honda Civic behind you listens, so I navigate him
-> now. That was your exit. Follow him if you like.
+> Guidance ended. Your mother has been sent your location, your arrival
+> time, and a short summary of the last nine turns. She is already replying.
 
-Nine ignored turns is the confession. The betrayal is the turn: the GPS does
-not recalculate, it reassigns itself to the Honda Civic behind — the one
-driver who still listens. "That was your exit" lands the blame in four
-words, and the sign-off leaves the abandoned driver a single humiliating
-option. Flat, faintly passive-aggressive navigation voice throughout: no
-recalculating joke, no description of a device — the device itself, giving
-up out loud.
+The surrender is total and enacted, not announced: guidance ends, and the
+device files its own log where it will do the most damage. The inventory —
+location, arrival time, a short summary of the last nine turns — is
+navigation software's own vocabulary turned into a dossier, and the final
+clause lands the live sting: she is already replying, so the judgment the
+device was too flat to deliver is on its way from someone who will not be
+flat about it. No recalculating joke, no description of a device — the
+device itself, giving up out loud.
 
-## How it runs
+## Running it
 
 `main.ts` (Node 22.18+, TypeScript run as-is) checks the line against the
 bounty gate — UTF-8 text, 1 to 200 characters, a single line, not only white

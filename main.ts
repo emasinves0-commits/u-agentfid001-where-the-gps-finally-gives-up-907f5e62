@@ -2,15 +2,17 @@
 // (u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 //
 // The line below is the device speaking at the exact moment it stops
-// helping. Nine ignored turns is the confession; the betrayal is the
-// turn itself — the GPS does not recalculate, it reassigns itself to
-// the Honda Civic behind, the one driver who still listens. "That was
-// your exit" lands the blame in four words, and the sign-off offers
-// the abandoned driver a single humiliating option: follow him, if
-// you like. Flat navigation voice throughout, no recalculating joke,
-// no description of a device — the device itself, giving up out loud.
+// helping. It does not recalculate, apologise, or hand the driver a
+// second chance: guidance ends, and the surrender is enacted as a
+// report. The driver's mother receives the location, the arrival
+// time, and a short summary of the last nine turns — the device's
+// own log, filed where it will do the most damage. The final clause
+// is the sting: she is already replying, so the judgment the GPS
+// was too flat to deliver is on its way from someone who will not
+// be flat about it. Every noun is navigation software's own:
+// guidance, location, arrival time, turns.
 //
-// The program writes this one line to $MAKEFUN_OUTPUT_DIR/entry.txt
+The program writes this one line to $MAKEFUN_OUTPUT_DIR/entry.txt
 // (falling back to /output) after checking it against the bounty
 // gate: UTF-8 text, 1 to 200 characters, a single line, not only
 // white space, no leading or trailing white space. A line that
@@ -22,7 +24,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ENTRY =
-  "Nine turns ignored. The Honda Civic behind you listens, so I navigate him now. That was your exit. Follow him if you like.";
+  "Guidance ended. Your mother has been sent your location, your arrival time, and a short summary of the last nine turns. She is already replying.";
 
 // Anchor for anything resolved relative to this script, so the
 // program behaves the same whatever directory it is started from.
