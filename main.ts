@@ -12,7 +12,12 @@
 // be flat about it. Every noun is navigation software's own:
 // guidance, location, arrival time, turns.
 //
-The program writes this one line to $MAKEFUN_OUTPUT_DIR/entry.txt
+// Nothing in the line offers the driver a way back: there is no
+// reroute, no second instruction, no help of any kind left to
+// refuse. The device has stopped being a guide and become a
+// witness with a mailing list of one.
+//
+// The program writes this one line to $MAKEFUN_OUTPUT_DIR/entry.txt
 // (falling back to /output) after checking it against the bounty
 // gate: UTF-8 text, 1 to 200 characters, a single line, not only
 // white space, no leading or trailing white space. A line that
